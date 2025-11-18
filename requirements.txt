@@ -1,0 +1,4 @@
+gradio
+tensorflow
+matplotlib
+numpy
